@@ -1,5 +1,9 @@
-h1{
-    background-color: beige;
-    color: rgb(176, 5, 5);
-    font-family: Georgia, 'Times New Roman', Times, serif;
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background-color: linear-gradient(to rgb(230, 87, 230), rgb(233, 155, 233));
+    
 }
